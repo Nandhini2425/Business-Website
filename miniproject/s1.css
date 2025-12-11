@@ -1,0 +1,65 @@
+#topbar
+{
+background-color:black;
+height:-10px;
+width:100%;
+color:red;
+}
+body
+{
+background-color:#EFECEC;
+}
+#container
+{
+background-color:#EFECEC;
+height:70px;
+width:90%;
+margin:0px auto;
+}
+#header
+{
+height:90px;
+background-color:#EFECEC;
+}
+#header h3
+{
+color:#00203FFF;
+margin-left:0px;
+margin-top:25px;
+font-size:26;
+}
+#header ul
+{
+float:right;
+margin-top:10px;
+}
+#header ul li
+{
+display:inline;
+margin-right:20px;
+}
+#header ul li a
+{
+color:#b11a21;
+font-size:18;
+text-decoration:none;
+}
+#header ul li a:hover
+{
+color: #ea11538;
+transition: .3s;
+}
+h1
+{
+color:#00203FFF;
+font-size:32;
+}
+p 
+{
+color:#ADEFD1FF;
+font-size:18;
+}
+div
+{
+text-align:center;
+}

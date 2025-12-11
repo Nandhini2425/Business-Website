@@ -1,0 +1,95 @@
+<html>
+
+<head>
+    <title>orders</title>
+
+    <link rel="stylesheet" href="order.css">
+
+</head>
+
+<body>
+<p>&nbsp;</p>
+        <nav>
+            <h2 class="logo">SAMI LABOUR ENGINEERING WORKS</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutus.html">About</a></li>
+                <li><a href="our services.html">Our services</a></li>
+                <li><a href="order.html">Orders</a></li>
+                <li><a href="drs.html">Doorstep Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact As</a></li>
+                <li><a href="Feedback.html">Feedback</a></li>
+                <li><a href="admin2.html">Admin</a></li>
+            </ul>
+        </nav>
+        <br></br><br></br><br></br>
+<div class="container">
+        <form action="orders.php" method="post">
+            <h1><b></b></h1></br>
+            <table border="0" align="left" cellpadding="10" cellspacing="10">
+                <tr>
+                    <td colspan="2" align="center"><h1> ORDERS</h1></td>
+                </tr>
+                <tr>
+                    <th><div align="left">CID:</div></th>
+                    <td><input type="text" name="Cid1" /></td>
+                </tr>
+                <tr>
+                    <th><div align="left">NAME:</div></th>
+                    <td><input type="text" name="name" /></td>
+                </tr>
+                <tr>
+                    <th><div align="left">ADDRESS:</div></th>
+                    <td><textarea cols="40" rows="5" name="address" size="20"
+                            placeholder="enter your address**"></textarea><br><br>
+                    </td>
+                </tr>
+                <tr>
+                    <th><div align="left">EMAIL:</div></th>
+                    <td><input type="text" name="email" placeholder="enter your emailid**" /></td>
+                </tr>
+                <tr>
+                    <th><div align="left">SELECT YOUR WORK:</div></th>
+                    <td>
+                        <select name="op" class="form-control">
+                            <option value="" name="op">select your needed</option>
+                            <option>Steel Gate</option>
+                            <option>Steel Grill & Railings</option>
+                            <option>Windows</option>
+                            <option>Stools/Tables/Benches</option>
+                            <option>Sheds</option>
+                            <option>Elevation Work</option>
+                        </select>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th><div align="left">SELECT THE MATERIAL TYPE:</div></th>
+                    <td>
+                        <select name="op1" class="form-control">
+                            <option value="" name="op1">select</option>
+                            <option>Steel</option>
+                            <option>Cast iron</option>
+                            <option>Carbon steel</option>
+                            <option>Stainless Steel</option>
+                            <option>Duplex & Super Duplex</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <th><div align="left">PHONE NO:</div></th>
+                    <td><input type="text" name="ph" /></td>
+                </tr>
+                <tr><td><button>PLACE ORDER</button></td>
+                </form>
+                <form action="index.html" method="post">  
+                 
+                <td><button><a href="#" class="link">CANCEL</a></button></td></tr>
+            </table>
+            
+            </form>
+            <img src="images/img/or3.jpg" alt="" width="50%" height="580px">
+        </div>
+</body>
+</html>

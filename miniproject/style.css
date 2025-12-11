@@ -1,0 +1,335 @@
+/* /INDEX CSS STRAT */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+#topbar {
+    background-color: black;
+    height: 20px;
+    width: 100%;
+}
+
+body {
+    background-color: #fff;
+}
+
+#container {
+
+    height: 100vh;
+    width: 100%;
+    margin: 0px auto;
+}
+
+#header {
+    height: 80px;
+    background-color: white;
+}
+
+#header h3 {
+    margin-top: 25px;
+    color: #49108b;
+    text-align: left;
+    font-weight: 800;
+    font-size: 26px;
+}
+
+#header ul {
+    float: right;
+    margin-top: 30px;
+}
+
+#header ul li {
+    display: inline;
+    margin-right: 30px;
+}
+
+#header ul li a {
+    color: #000000;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#header ul li a:hover {
+    color: #49108b;
+}
+
+.con {
+    margin-top: 30px;
+}
+
+.con h1 {
+    text-align: center;
+    color: #49108b;
+    font-size: 32px;
+}
+
+.con p {
+    margin-top: 10px;
+    text-align: center;
+    color: #616D7E;
+    font-size: 18px;
+}
+
+div {
+    text-align: center;
+}
+
+#image img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(50%);
+    margin-top: 30px;
+    width: 50%;
+    height: 50%;
+}
+
+
+/* INDEX CSS END */
+
+/* ABOUT CSS START */
+
+.about h1 {
+    text-align: center;
+    color: #49108b;
+    margin-top: 30px;
+    font-size: 30px;
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#content1 {
+    width: 80%
+}
+
+#content1 h2 {
+    color: #7f27ff;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+#content1 p {
+    letter-spacing: 0.5px;
+    line-height: 35px;
+}
+
+#content1 ul {
+    text-align: left;
+    list-style-type: none;
+}
+
+#content1 ul li {
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    line-height: 35px;
+}
+
+#content1 h3 a input {
+    margin-top: 30px;
+    font-size: 20px;
+    color: #7f27ff;
+    padding: 10px;
+    border: 1px solid #7f27ff;
+    border-radius: 10px;
+}
+
+/* ABOUT CSS END */
+
+/* OUR SERVICES CSS START */
+
+.service #banner img {
+    width: 95%;
+    height: 500px;
+}
+
+.service h1 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+#s1 img {
+    width: 50%;
+    height: 350px;
+    margin-bottom: 30px;
+}
+
+#s1 .s1c {
+    width: 80%;
+    transform: translate(15%);
+}
+
+#s1 .s1c h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#s1 .s1c p {
+    text-align: center;
+    margin-bottom: 30px;
+    line-height: 30px;
+}
+
+/* OUR SERVICES CSS END */
+
+/* ORDER CSS START */
+
+.form-content h1 {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: #7f27ff;
+}
+
+.table1 table {
+    width: 80%;
+    height: 70vh;
+    transform: translate(12%);
+    padding: 25px;
+    border: 2px solid #7f27ff;
+    border-radius: 5px;
+}
+
+table tr th {
+    font-size: 20px;
+}
+
+table tr td input {
+    width: 80%;
+    height: 100%;
+    font-size: 20px;
+    outline: none;
+    border: none;
+}
+
+table tr td textarea {
+    width: 80%;
+    height: auto;
+    font-size: 20px;
+    outline: none;
+    border: none;
+}
+
+table tr td select {
+    width: 80%;
+    height: auto;
+    font-size: 20px;
+    outline: none;
+    border: none;
+}
+
+.btn input {
+    font-size: 20px;
+    border: 1px solid #49108b;
+    padding: 20px;
+    width: 25%;
+    height: auto;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #49108b;
+    font-weight: 600;
+}
+
+.btn input:hover {
+    background-color: #49108b;
+    color: #fff;
+}
+
+.btn1 input {
+    font-size: 20px;
+    border: 1px solid #49108b;
+    padding: 20px;
+    width: 25%;
+    height: auto;
+    border-radius: 10px;
+    background-color: #fff;
+    color: #49108b;
+    font-weight: 600;
+}
+
+.btn1 input:hover {
+    background-color: #49108b;
+    color: #fff;
+}
+
+/* OUR SERVICES CSS END */
+
+/* GALLERY CSS START */
+
+.images {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+}
+
+.h-tag {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    color: #7f27ff;
+}
+
+.head-img img {
+    width: 800px;
+    height: 400px;
+    margin-bottom: 3rem;
+}
+
+/* GALLERY CSS END */
+
+/* CONTACT CSS START */
+
+.contact1 {
+    margin-top: 3rem;
+    width: 100%;
+    height: 40vh;
+}
+.row {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    columns: 2;
+    gap: 200px;
+    margin-top: 8rem;
+
+}
+.column img {
+    width: 500px;
+    height: 300px;
+}
+
+.column h2 {
+    color: #49108b;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.column p {
+    color: #000000;
+    letter-spacing: 0.5px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.column button {
+    border: 1px solid #7f27ff;
+    padding: 8px;
+    border-radius: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.column button a {
+    text-decoration: none;
+    color: #7f27ff;
+}
+
+/* CONTACT CSS END */
+

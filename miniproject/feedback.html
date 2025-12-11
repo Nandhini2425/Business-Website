@@ -1,0 +1,85 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+
+<head> 
+	<meta charset="UTF-8"> 
+	<meta name="viewport"
+		content="width=device-width,initial-scale=1.0"> 
+	<title>Responsive Form Card</title> 
+	<link rel="stylesheet" href="fb.css">
+        <link rel="stylesheet" type="text/css" href="nav1.css"/>
+</head>
+
+<body>
+<nav>
+<h2 class="logo">SAMI LABOUR ENGINEERING WORKS</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="aboutus.html">About</a></li>
+<li><a href="our services.html">Our services</a></li>
+<li><a href="order.html">Orders</a></li>
+<li><a href="drs.html">Doorstep Services</a></li>
+<li><a href="gallery.html">Gallery</a></li>
+<li><a href="contact.html">Contact As</a></li>
+<li><a href="Feedback.html">Feedback</a></li>
+<li><a href="admin2.html">Admin</a></li>
+</ul>
+</nav>
+<br></br><br></br><br></br>
+<body>
+<form action="fb.php" method="post">
+
+	<h1>FEED BACK FOR SLEW</h1> 
+	
+	<div class="form-box"> 
+		<div class="textup"> 
+			
+			It only takes two minutes!! 
+		</div> 
+		<form> 
+			<label for="uname"> 
+				Customer Name 
+			</label> 
+			<input type="text" id="uname"
+				name="uname" required> 
+
+			<label for="email"> 
+				Email
+			</label> 
+			<input type="email" id="email"
+				name="email" required> 
+
+			<label for="phone">  
+				Phone No 
+			</label> 
+			<input type="tel" id="phone"
+				name="phone" required> 
+
+			<label> 
+				<i class="fa-solid fa-face-smile"></i> 
+				Do you satisfy with our service? 
+			</label> 
+			<div class="radio-group"> 
+				<input type="radio" id="yes"
+					name="satisfy" value="yes" checked> 
+				<label for="yes">Yes</label> 
+
+				<input type="radio" id="no"
+					name="satisfy" value="no"> 
+				<label for="no">No</label> 
+			</div> 
+
+			<label for="msg"> 
+				Write your Suggestions: 
+			</label> 
+			<textarea id="msg" name="msg"
+					rows="4" cols="10" required> 
+			</textarea> 
+			<button type="submit"> 
+				Submit 
+			</button> 
+		</form> 
+	</div> 
+</body> 
+
+</html>
